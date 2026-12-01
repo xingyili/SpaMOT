@@ -1,0 +1,238 @@
+{
+  "palette": [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#BCBD22",
+    "#17BECF",
+    "#AEC7E8",
+    "#FFBB78",
+    "#98DF8A",
+    "#FF9896",
+    "#C5B0D5",
+    "#C49C94",
+    "#F7B6D2",
+    "#DBDB8D",
+    "#9EDAE5",
+    "#393B79",
+    "#637939",
+    "#8C6D31",
+    "#843C39",
+    "#7B4173",
+    "#3182BD"
+  ],
+  "collections": {
+    "embryo": {
+      "0": {
+        "display_id": 1,
+        "colour": "#1F77B4"
+      },
+      "1": {
+        "display_id": 2,
+        "colour": "#FF7F0E"
+      },
+      "2": {
+        "display_id": 3,
+        "colour": "#2CA02C"
+      },
+      "3": {
+        "display_id": 4,
+        "colour": "#D62728"
+      },
+      "4": {
+        "display_id": 5,
+        "colour": "#9467BD"
+      },
+      "5": {
+        "display_id": 6,
+        "colour": "#8C564B"
+      },
+      "6": {
+        "display_id": 7,
+        "colour": "#E377C2"
+      },
+      "7": {
+        "display_id": 8,
+        "colour": "#BCBD22"
+      }
+    },
+    "postnatal": {
+      "0": {
+        "display_id": 1,
+        "colour": "#1F77B4"
+      },
+      "1": {
+        "display_id": 2,
+        "colour": "#FF7F0E"
+      },
+      "2": {
+        "display_id": 3,
+        "colour": "#2CA02C"
+      },
+      "3": {
+        "display_id": 4,
+        "colour": "#D62728"
+      },
+      "4": {
+        "display_id": 5,
+        "colour": "#9467BD"
+      },
+      "5": {
+        "display_id": 6,
+        "colour": "#8C564B"
+      },
+      "6": {
+        "display_id": 7,
+        "colour": "#E377C2"
+      },
+      "7": {
+        "display_id": 8,
+        "colour": "#BCBD22"
+      }
+    },
+    "mouse_S2": {
+      "0": {
+        "display_id": 1,
+        "colour": "#1F77B4"
+      },
+      "1": {
+        "display_id": 2,
+        "colour": "#FF7F0E"
+      },
+      "2": {
+        "display_id": 3,
+        "colour": "#2CA02C"
+      },
+      "3": {
+        "display_id": 4,
+        "colour": "#D62728"
+      },
+      "4": {
+        "display_id": 5,
+        "colour": "#9467BD"
+      },
+      "5": {
+        "display_id": 6,
+        "colour": "#8C564B"
+      },
+      "6": {
+        "display_id": 7,
+        "colour": "#E377C2"
+      },
+      "7": {
+        "display_id": 8,
+        "colour": "#BCBD22"
+      },
+      "8": {
+        "display_id": 9,
+        "colour": "#17BECF"
+      },
+      "9": {
+        "display_id": 10,
+        "colour": "#AEC7E8"
+      },
+      "10": {
+        "display_id": 11,
+        "colour": "#FFBB78"
+      },
+      "11": {
+        "display_id": 12,
+        "colour": "#98DF8A"
+      },
+      "12": {
+        "display_id": 13,
+        "colour": "#FF9896"
+      },
+      "13": {
+        "display_id": 14,
+        "colour": "#C5B0D5"
+      }
+    },
+    "mouse_S1": {
+      "Basal_plate_of_hindbrain": {
+        "display_id": 1,
+        "colour": "#1F77B4"
+      },
+      "Cartilage_1": {
+        "display_id": 2,
+        "colour": "#FF7F0E"
+      },
+      "Cartilage_2": {
+        "display_id": 3,
+        "colour": "#2CA02C"
+      },
+      "Cartilage_3": {
+        "display_id": 4,
+        "colour": "#D62728"
+      },
+      "Cartilage_4": {
+        "display_id": 5,
+        "colour": "#9467BD"
+      },
+      "Diencephalon_and_hindbrain": {
+        "display_id": 6,
+        "colour": "#8C564B"
+      },
+      "DPallm": {
+        "display_id": 7,
+        "colour": "#E377C2"
+      },
+      "DPallv": {
+        "display_id": 8,
+        "colour": "#BCBD22"
+      },
+      "Mesenchyme": {
+        "display_id": 9,
+        "colour": "#17BECF"
+      },
+      "Midbrain": {
+        "display_id": 10,
+        "colour": "#AEC7E8"
+      },
+      "Muscle": {
+        "display_id": 11,
+        "colour": "#FFBB78"
+      },
+      "Primary_brain_1": {
+        "display_id": 12,
+        "colour": "#98DF8A"
+      },
+      "Subpallium_1": {
+        "display_id": 13,
+        "colour": "#FF9896"
+      },
+      "Subpallium_2": {
+        "display_id": 14,
+        "colour": "#C5B0D5"
+      },
+      "Thalamus": {
+        "display_id": 15,
+        "colour": "#C49C94"
+      }
+    },
+    "tonsil": {
+      "connective and epithelial tissue": {
+        "display_id": 1,
+        "colour": "#1F77B4"
+      },
+      "germinal center": {
+        "display_id": 2,
+        "colour": "#FF7F0E"
+      },
+      "lymphoid follicle": {
+        "display_id": 3,
+        "colour": "#2CA02C"
+      },
+      "tonsillar parenchyma": {
+        "display_id": 4,
+        "colour": "#D62728"
+      }
+    }
+  },
+  "missing_colour": "#D9D9D9",
+  "source_sha256": "24fb91f76c84a82412e2bd2dbe9fcd7fe34d484f490ea2c984f2c37ed6aafb44"
+}

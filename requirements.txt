@@ -1,0 +1,16 @@
+torch==2.5.0
+numpy==1.25.2
+pandas==2.3.3
+scipy==1.9.3
+anndata==0.10.9
+scanpy==1.10.3
+h5py==3.14.0
+scikit-learn==1.6.1
+matplotlib==3.9.4
+igraph==1.0.0
+leidenalg==0.11.0
+umap-learn==0.5.11
+threadpoolctl==3.6.0
+ipykernel==6.31.0
+nbformat==5.10.4
+nbclient==0.10.2
